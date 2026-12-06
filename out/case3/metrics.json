@@ -1,0 +1,18 @@
+{
+  "valid_pixels": 16320,
+  "coverage_pct": 100.0,
+  "bad2_pct": 0.0,
+  "rmse_px": 0.007547592055306999,
+  "case": "case3",
+  "numDisparities": 32,
+  "blockSize": 5,
+  "P1": 200,
+  "P2": 800,
+  "f": 520.0,
+  "B": 0.12,
+  "doffs": 0.0,
+  "gt_depth_mean_m": 7.799999999999998,
+  "pred_depth_mean_m": 7.799118217054262,
+  "depth_mae_m": 0.0008817829457364331,
+  "depth_coverage_pct": 100.0
+}
